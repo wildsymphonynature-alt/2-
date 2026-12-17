@@ -1,0 +1,35 @@
+{
+  "name": "functivo",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "test": "node --experimental-strip-types --test tests/engine.test.mts tests/mathcore.test.mts tests/routing.test.mts tests/chinese.test.mts tests/russian.test.mts tests/french.test.mts tests/geometry.test.mts tests/surface.test.mts tests/notebook.test.mts tests/newcalcs.test.mts tests/games.test.mts tests/soccer-game.test.mts tests/turkish.test.mts tests/spanish.test.mts tests/portuguese.test.mts tests/hindi.test.mts tests/locales-quality.test.mts tests/markets.test.mts tests/financial-market-tools.test.mts tests/phase41-advanced-financial-tools.test.mts tests/practical.test.mts tests/seo-examples.test.mts tests/experience.test.mts tests/returning.test.mts tests/puzzles-seo.test.mts tests/puzzle-sharing.test.mts tests/arabic-visual.test.mts tests/page-faq.test.mts tests/calculator-puzzles.test.mts tests/device-qr.test.mts tests/arcade-games.test.mts tests/arcade-registry.test.mts tests/arcade-online.test.mts tests/energy.test.mts tests/chess.test.mts tests/category-menu.test.mts tests/home-categories.test.mts tests/planning-calculators.test.mts tests/registry-icons.test.mts tests/contextual-faq.test.mts tests/navigation-scroll.test.mts tests/route-experience.test.mts tests/phase53-practical-calculators.test.mts tests/removed-sections.test.mts tests/currency-suite.test.mts tests/travel-calculators.test.mts tests/publisher-calculators.test.mts tests/sports-arcade.test.mts tests/cricket-game.test.mts tests/cricket-3d-physics.test.mts tests/eight-ball-pool.test.mts tests/sports-seo.test.mts tests/sports-sharing.test.mts tests/cricket-3d-integration.test.mts tests/cricket-character-rig.test.mts tests/phase84-trending-calculators.test.mts tests/table-tennis-3d.test.mts tests/production-env.test.mts tests/jsonld.test.mts tests/public-origin.test.mts",
+    "check:i18n": "node scripts/check-i18n.mjs",
+    "verify": "npm run typecheck && npm test && npm run check:i18n && npm run build",
+    "assets:cricket-3d": "node scripts/download-cricket-3d-models.mjs",
+    "check:release-env": "node scripts/validate-production-env.mjs"
+  },
+  "dependencies": {
+    "next": "14.2.15",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "three": "0.160.0"
+  },
+  "devDependencies": {
+    "@types/node": "20.14.10",
+    "@types/react": "18.3.3",
+    "@types/react-dom": "18.3.0",
+    "autoprefixer": "10.4.20",
+    "postcss": "8.4.47",
+    "tailwindcss": "3.4.13",
+    "typescript": "5.5.4",
+    "@types/three": "0.160.0"
+  },
+  "engines": {
+    "node": ">=22.16.0 <27"
+  }
+}
